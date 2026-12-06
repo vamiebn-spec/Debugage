@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#211d35;background:#f5f3fb;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}.page{max-width:1120px;margin:0 auto;padding:64px 28px}
+header{margin-bottom:34px}h1{font:800 clamp(2.2rem,5vw,3.5rem) Manrope;margin:10px 0;color:#241b43;letter-spacing:-.04em}
+header p,.muted{color:#777187;line-height:1.6}.eyebrow,.number{font-size:.75rem;font-weight:700;letter-spacing:.13em;color:#7656d6}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.panel{background:#fff;border:1px solid #e9e4f4;border-radius:20px;padding:25px;box-shadow:0 12px 34px #2e1b5510;min-height:350px}
+h2{font:700 1.25rem Manrope;margin:12px 0}.counter{font:800 3.2rem Manrope;color:#6d4bd1;margin:22px 0}
+button{border:0;border-radius:10px;padding:12px 17px;background:#6d4bd1;color:white;font-weight:700;cursor:pointer}button:hover{background:#5635b8}
+ul{padding-left:20px;line-height:2.1;min-height:110px}li::marker{color:#7656d6}.greeting{font:700 1.25rem Manrope;color:#6d4bd1;min-height:30px;margin:26px 0}
+label{display:block;font-size:.85rem;font-weight:700;margin-bottom:8px}input{width:100%;border:1px solid #ddd5ee;border-radius:9px;padding:11px;font:inherit;outline-color:#7656d6}
+.hint{font-size:.75rem;color:#938ca3;margin-top:22px;line-height:1.5}footer{margin-top:28px;color:#938ca3;font-size:.85rem}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.page{padding:35px 18px}.panel{min-height:0}}
